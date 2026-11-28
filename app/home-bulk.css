@@ -1,0 +1,91 @@
+.bulk-section {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(24rem, 33.3vw, 32rem);
+  overflow: hidden;
+  margin-bottom: clamp(2.5rem, 5vw, 4.5rem);
+  border-radius: clamp(2rem, 2.8vw, 2.5rem);
+  background: #44483b;
+  color: #fff7e9;
+}
+
+.bulk-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 0;
+  width: 59%;
+  min-height: inherit;
+  padding: clamp(1.5rem, 4.5vw, 4.5rem);
+}
+
+.bulk-content > .home-eyebrow {
+  color: #f5e8c7;
+}
+
+.bulk-content > h2 {
+  max-width: 16ch;
+  margin: .75rem 0 1rem;
+  font: var(--type-h1);
+  color: inherit;
+  text-wrap: balance;
+}
+
+.bulk-content > p {
+  max-width: 43ch;
+  margin: 0 0 1.75rem;
+  font: var(--type-secondary);
+  color: #fff7e9;
+}
+
+.bulk-content .home-button {
+  min-height: 44px;
+  border-radius: 99rem;
+}
+
+.bulk-visual {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.bulk-visual::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #1e251cc4, #1e251c70 48%, transparent 70%);
+}
+
+.bulk-visual > img {
+  object-fit: cover;
+  object-position: right center;
+}
+
+@media (max-width: 720px) {
+  .bulk-section {
+    --bulk-photo-height: clamp(12rem, 55vw, 22rem);
+    min-height: 0;
+  }
+
+  .bulk-visual {
+    bottom: auto;
+    height: var(--bulk-photo-height);
+  }
+
+  .bulk-visual::after {
+    background: linear-gradient(180deg, transparent 60%, #44483b);
+  }
+
+  .bulk-visual > img {
+    object-position: 85% center;
+  }
+
+  .bulk-content {
+    width: 100%;
+    padding: clamp(1.25rem, 5vw, 2.25rem);
+    padding-top: calc(var(--bulk-photo-height) + .5rem);
+  }
+}

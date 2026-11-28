@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 70" fill="none">
+  <defs>
+    <g id="fan">
+      <path d="M0 32C24-9 62-9 86 32H0Z" fill="#fbf3e5" />
+      <path d="M0 32C24-9 62-9 86 32M8 32C29 0 57 0 78 32M17 32C34 10 52 10 69 32M26 32C37 20 49 20 60 32" stroke="#c99b61" stroke-width="1.65" stroke-linecap="round" />
+    </g>
+  </defs>
+  <g opacity=".55">
+    <use href="#fan" x="36" y="3" />
+    <use href="#fan" x="69" y="18" />
+    <use href="#fan" x="4" y="23" />
+    <use href="#fan" x="40" y="35" />
+  </g>
+</svg>

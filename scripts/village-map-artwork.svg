@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="bt-cartography" aria-hidden="true"
+     viewBox="0 0 {width} {height}" preserveAspectRatio="none">
+  <title>Bản đồ minh họa làng gốm Bát Tràng</title>
+  <desc>Dữ liệu địa lý © OpenStreetMap contributors (https://www.openstreetmap.org/copyright), ODbL (https://opendatacommons.org/licenses/odbl/1-0/).</desc>
+  <style>
+    .bt-cartography[data-village-only] .bt-context {{ display: none; }}
+    .bt-cartography .bt-surroundings {{
+      --bt-land: #f1ede5; --bt-block: #eae4dc; --bt-field: #e9ebd1;
+      --bt-green: #d8e2c0; --bt-grove: #c6d8b0; --bt-water: #a4d1df;
+      --bt-roof0: #d8c9bd; --bt-roof1: #ddd0c5; --bt-roof2: #e2d6ca;
+      --bt-roof-edge: #cdbdb0; --bt-road-edge: #ded8ce;
+      --bt-road-trail: #f9f6f0; --bt-road-lane: #f9f6f2; --bt-road-local: #fffdf8;
+      --bt-road-collector: #fff9ec; --bt-road-arterial: #f4d4a6; --bt-road-highway: #e7b29c;
+    }}
+    .bt-cartography .bt-village {{
+      --bt-land: #f7d9a8; --bt-block: #f6cf99; --bt-field: #e0df9c;
+      --bt-green: #c6d383; --bt-grove: #aebd68; --bt-water: #79bbc9;
+      --bt-roof0: #d88c56; --bt-roof1: #e9a66c; --bt-roof2: #e7a16a;
+      --bt-roof-edge: #c7804d; --bt-road-edge: #e9b986;
+      --bt-road-trail: #fff2d4; --bt-road-lane: #ffefd1; --bt-road-local: #fff4de;
+      --bt-road-collector: #fff1d4; --bt-road-arterial: #f9cf7e; --bt-road-highway: #f2b67c;
+    }}
+    .bt-cartography .bt-labels {{
+      fill: #605345; stroke: #fcf7eb; stroke-width: 2.6;
+      font: 600 calc(10.5px * var(--bt-label-scale, 1)) system-ui, sans-serif; text-anchor: middle;
+      paint-order: stroke; stroke-linecap: round; stroke-linejoin: round;
+    }}
+    .bt-cartography .bt-labels text {{ vector-effect: non-scaling-stroke; }}
+    .bt-cartography .bt-label-place {{
+      fill: #5a5145; font: 600 calc(15px * var(--bt-label-scale, 1)) Georgia, serif; letter-spacing: .3px;
+    }}
+    .bt-cartography .bt-label-water {{
+      fill: #376b82; stroke: #d4ebee; font: italic calc(12px * var(--bt-label-scale, 1)) Georgia, serif;
+    }}
+    .bt-cartography .bt-label-red-river {{
+      fill: #f2e8cd; stroke: #184b64; stroke-width: 1.2;
+      font: 400 calc(20px * var(--bt-label-scale, 1)) Georgia, serif;
+      letter-spacing: calc(2.6px * var(--bt-label-scale, 1));
+    }}
+  </style>
+  <defs>
+    <clipPath id="bt-village-clip"><path d="{village}"/></clipPath>
+    <clipPath id="bt-river-clip"><path d="{river}"/></clipPath>
+    <path id="bt-water" fill-rule="evenodd" d="{water}"/>
+    <linearGradient id="bt-river-glaze" x2="1" y2="1">
+      <stop stop-color="#074257"/><stop offset=".52" stop-color="#14627d"/><stop offset="1" stop-color="#083b55"/>
+    </linearGradient>
+    <linearGradient id="bt-boat-glaze" x2=".15" y2="1">
+      <stop stop-color="#fff6d9"/><stop offset="1" stop-color="#f8ce8c"/>
+    </linearGradient>
+    <linearGradient id="bt-tree-glaze" x2=".65" y2="1">
+      <stop stop-color="#c3bc67"/><stop offset=".55" stop-color="#8da454"/><stop offset="1" stop-color="#4b7448"/>
+    </linearGradient>
+    <pattern id="bt-waterlines" width="160" height="106" patternUnits="userSpaceOnUse" patternTransform="rotate(-36)">
+      <path d="M-12 42q33-13 73-1t111 .5M-12 49q29-13 72-.8t112-.5M-12 58q29-13 73-2t111-.1M-12 87q25-11 55-7t70 7q40 5 59-2"
+            fill="none" stroke="#a9d2d3" stroke-width=".65" opacity=".15"/>
+    </pattern>
+    <g id="bt-wave" fill="none" stroke-linecap="round">
+      <path d="M-55 4C-27-12-2-14 26-3q23 10 48-1M-60 12C-29-3-4-6 24 4q26 10 52-1M-49 18C-27 9-2 8 23 15q24 7 41-1"
+            stroke="#97c4cb" stroke-width="1.7" opacity=".3"/>
+      <path d="M-68 24q45-16 89-2 24 7 58-3M-44 30q36-13 66-2 18 6 36 1"
+            stroke="#6fa9b8" stroke-width=".95" opacity=".38"/>
+    </g>
+    <g id="bt-boat">
+      <path d="M-42 23q31 19 78-8m-86 8q24 25 89-2m-74 17q20 7 47 0" fill="none" stroke="#9bb9b5" stroke-opacity=".42"/>
+      <path d="M-38 13Q-3 5 37-11 27 15 1 23-23 29-38 13Z" fill="#063a49" opacity=".55" transform="translate(1 3)"/>
+      <path d="M-40 12Q-2 4 37-13 26 14 1 20-24 27-40 12Z" fill="#9b562b" stroke="#e7b368" stroke-width="1.4"/>
+      <path d="M-35 12q37-3 66-21Q17 13-3 18q-17 3-32-6Z" fill="#d89a52" stroke="#8d4d28" stroke-width=".9"/>
+      <path d="m-23 13 8 6m6-10 10 8m3-12 8 7m3-11 6 5" fill="none" stroke="#824e2b" stroke-width="1.15"/>
+      <path d="M-5-8q-7 6-14 9l4 8 15-5 6-9Z" fill="#154e65" stroke="#124253" stroke-width="1.6"/>
+      <path d="M-8-12 7-29 25-14Q10-5-8-12Z" fill="url(#bt-boat-glaze)" stroke="#c79654" stroke-width="1"/>
+      <path d="m7-27 2 14m-13 9 41 22" stroke="#e5ba73" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="m35 16 10 6-3 3-8-6Z" fill="#c08745"/>
+    </g>
+    <g id="bt-tree">
+      <ellipse cx="4" cy="3" rx="15" ry="6.5" fill="#736b3b" opacity=".24"/>
+      <path d="M-2 4-1-11 2-13l3 17Z" fill="#8c653b"/>
+      <path d="M-4-8c-9 2-13-4-12-9-2-6 3-11 7-11 2-8 12-9 16-4 7-1 11 3 11 9 6 4 3 11-4 12C9-5 0-7-4-8Z"
+            fill="url(#bt-tree-glaze)" stroke="#778e4a" stroke-width=".65"/>
+      <path d="M-13-17c1 4 6 6 10 4 1 6 12 6 16 1m-22-15q6-4 10 1m3-5q5 0 8 5"
+            fill="none" stroke="#657d46" stroke-opacity=".46" stroke-width="1.1" stroke-linecap="round"/>
+      <path d="M-10-23q3-4 7-2m8-3q3-2 6 1" fill="none" stroke="#e4ce80" stroke-opacity=".6" stroke-width="1" stroke-linecap="round"/>
+    </g>
+{landscape}
+  </defs>
+  <use href="#bt-landscape" class="bt-surroundings bt-context"/>
+  <g class="bt-village" clip-path="url(#bt-village-clip)">
+    <use href="#bt-landscape"/>
+    <use href="#bt-water" fill="url(#bt-river-glaze)" clip-path="url(#bt-river-clip)"/>
+    <rect width="{width}" height="{height}" fill="url(#bt-waterlines)" clip-path="url(#bt-river-clip)"/>
+    {illustrations}
+  </g>
+  <g class="bt-labels bt-context">{labels}</g>
+  <g class="bt-labels">{village_labels}</g>
+</svg>

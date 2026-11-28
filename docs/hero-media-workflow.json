@@ -1,0 +1,52 @@
+{
+  "status": "blocked_zero_higgsfield_credits",
+  "credit_balance_at_preparation": 0,
+  "video_job_submitted": false,
+  "image": {
+    "generator": "Built-in image_gen",
+    "reference": "public/media/pottery-hero-reference-v1.png",
+    "poster": "public/media/pottery-hero-poster-v1.jpg",
+    "higgsfield_media_id": "63d6c1c5-7675-43d4-a8e7-54262aa4c501",
+    "higgsfield_upload_status": "uploaded",
+    "prompt": "Use case: photorealistic-natural. Asset type: pristine cinematic first-frame reference for an image-to-video website hero, not a screenshot or UI mockup. Create one very wide landscape 16:9 editorial photograph of an experienced Vietnamese potter at a traditional Bat Trang ceramics workshop, closely framed on only their forearms and two anatomically natural hands gently shaping a single large warm ivory-beige wet clay vase on a wooden pottery wheel. Dark indigo linen work shirt, no face in frame. Composition: vase centered at 70% of image width and lower half, hands enter from upper right, both hands and full vase rim visible, enough room around the vase for small real pottery motions. The left 35% of the image is quiet softly defocused warm cream workshop wall and soft natural window light, suitable for live website text, with no objects competing there. Background behind the potter is a deep softly blurred earthy workshop with ceramic shelves. Materials: fine concentric wheel lines, moist clay, believable fingers and subtle clay smears, tactile fabric. Lighting: gentle warm daylight from upper left, calm authentic artisanal documentary atmosphere, subtle filmic contrast, realistic natural colors, premium craft editorial photography, no glossy CGI. Camera: steady eye-level close-medium landscape, 50mm photographic feeling, shallow depth of field, sharp vase rim and fingers. Constraints: exactly one vase, exactly two hands belonging to one person, no text, no letters, no logo, no red stamp, no watermark, no border, no graphic waves, no gradients painted over the image, no UI or buttons, no merged or extra fingers. The still will be animated into a slow uninterrupted pottery-making shot; keep the framing clean and physically plausible.",
+    "role": "start_image"
+  },
+  "video": {
+    "provider": "Higgsfield",
+    "estimated_credits": 9,
+    "prepared_params": {
+      "model": "kling3_0",
+      "duration": 6,
+      "mode": "std",
+      "sound": "off",
+      "aspect_ratio": "16:9",
+      "count": 1,
+      "prompt": "Generate one six-second continuous locked-off shot that begins exactly at the supplied START IMAGE and ends exactly at the supplied END IMAGE. These are two keyframes of the same Bat Trang pottery workshop, same artisan, same vase and same camera. Interpolate a physically plausible slow gesture between them: the wheel turns steadily while the hand inside the vase rises gently to finish the inner edge of the rim, and the other hand slides slightly upward to smooth the outer rim. Preserve coherent fingers, wrists, forearms and the same single beige vase throughout. The rim becomes subtly more even, without changing the vase's overall shape. Preserve the exact composition, fixed camera, lighting, indigo shirt and quiet cream negative space on the left for live website text. Motion must be slow, tactile and continuous, suitable for paused forward/backward scroll scrubbing. No camera movement, cuts, zoom, scene changes, extra hands, warped fingers, floating fingers, new objects, text, logos, watermarks, or sound. Do not crossfade the images or morph objects: show natural hand and pottery-wheel movement connecting the two supplied poses.",
+      "medias": [
+        {
+          "role": "start_image",
+          "value": "63d6c1c5-7675-43d4-a8e7-54262aa4c501"
+        },
+        {
+          "role": "end_image",
+          "value": "010cdb3c-5524-4f97-88c1-c4d75f515d1c"
+        }
+      ]
+    }
+  },
+  "review_before_activation": [
+    "Check the actual first, middle and last video frames for coherent fingers, stable vase and natural wheel motion.",
+    "Verify no cuts, text, watermark, camera movement, or sudden shape changes.",
+    "Only then run npm run hero:prepare -- /absolute/path/to/reviewed-higgsfield-result.mp4.",
+    "Verify forward/reverse scrubbing, stop scrolling, pause toggle, keyboard, route cleanup, mobile and reduced-motion fallback."
+  ],
+  "reference_strategy": "start_and_end_frames",
+  "end_image": {
+    "generator": "Built-in image_gen edit derived from the start frame",
+    "reference": "public/media/pottery-hero-end-reference-v1.png",
+    "role": "end_image",
+    "higgsfield_media_id": "010cdb3c-5524-4f97-88c1-c4d75f515d1c",
+    "higgsfield_upload_status": "uploaded",
+    "prompt": "Use case: precise-object-edit. Asset type: END FRAME for a six-second image-to-video sequence. The attached/reference image is the exact START FRAME. Edit this photo into the end of the SAME uninterrupted locked-off pottery-making shot; do not generate a different scene. Preserve exactly the camera position, focal length, crop and 16:9 aspect ratio, warm daylight and shadows, cream negative space on the left, background shelves, indigo shirt, skin tone, one large beige clay vase and wooden wheel. Make a small clearly readable, physically plausible end-of-gesture change: the hand which starts inside the vase has risen only a few centimeters so its fingertips now gently finish and support the INNER EDGE of the rim rather than being deep in the opening; the other hand has slid slightly upward along the outside neck to softly smooth the OUTER EDGE of the rim. Both hands must remain in natural contact with the same vase; coherent wrist and forearm positions and exactly five fingers on each hand, with sensible occlusion. The rim is subtly more even and refined, still the same shape and vessel; do not morph the entire vase. Keep fine circular clay lines and realistic wet slip. The wheel may have made a small rotation but framing and background stay fixed. This is a restrained final frame, naturally reachable from the start photo in six seconds by slow pottery motion. Keep the entire left third unchanged and empty for live website text. No face added, no additional hands, no extra fingers, no tools or new objects, no text, no logo, no watermark, no montage, no border. Photorealistic premium craft documentary still, preserve natural texture and exact visual continuity."
+  }
+}

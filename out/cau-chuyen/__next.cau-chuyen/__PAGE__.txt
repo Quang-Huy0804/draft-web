@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:"/_next/static/chunks/2u-exp3xf4mug.js"
+c:"/_next/static/chunks/3l7-gobz-n8db.js"
+d:"/_next/static/chunks/3p-w27gabh-x8.js"
+e:I[48303,["$2","$b","$c","$d"],"default"]
+f:I[58441,["$2","$b","$c","$d"],"default"]
+10:I[22016,["$2","$b","$c","$d"],""]
+11:I[97367,["$2"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$2"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2"],"$17"]
+19:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2ab2f4mhq12dz.css","style"]
+:HL["/_next/static/chunks/152q-f430vvt-.css","style"]
+6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"home-page","children":[["$","$Le",null,{"active":"stories"}],["$","$Lf",null,{}],["$","footer",null,{"className":"home-footer","children":[["$","div",null,{"className":"home-container footer-columns BJhAoa_footerColumns","children":[["$","$L10",null,{"className":"home-footer-brand","href":"/","aria-label":"Bát Tràng — Làng Gốm — Trang chủ","children":[["$","div",null,{"className":"header-logo-wrap","children":["$","svg",null,{"className":"header-logo","width":"32","height":"35","viewBox":"8 0 112 128","fill":"var(--brand-ink, #f5e8c7)","aria-hidden":"true","children":["$","use",null,{"href":"/icon.svg#brand-mark"}]}]}],["$","div",null,{"className":"brand-text","children":[["$","span",null,{"className":"brand-title","children":"Bát Tràng"}],["$","span",null,{"className":"brand-subtitle","children":"— LÀNG GỐM —"}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"children":"Khám phá"}],["$","$L10",null,{"href":"/san-pham/","children":"Sản phẩm"}],["$","$L10",null,{"href":"/nghe-nhan/","children":"Nghệ nhân"}]]}],["$","div",null,{"children":[["$","h3",null,{"children":"Làng nghề"}],["$","$L10",null,{"href":"/cau-chuyen/","aria-current":"page","children":"Câu chuyện làng gốm"}],["$","$L10",null,{"href":"/#quy-trinh","children":"Quy trình chế tác"}],["$","$L10",null,{"href":"/ban-do/","children":"Bản đồ làng nghề"}]]}],["$","div",null,{"children":[["$","h3",null,{"children":"Hỗ trợ"}],["$","$L10",null,{"href":"/san-pham/?gio-hang=1","children":"Yêu cầu báo giá"}]]}]]}],["$","div",null,{"className":"footer-village-art","aria-hidden":"true"}]]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/152q-f430vvt-.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2u-exp3xf4mug.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3l7-gobz-n8db.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3p-w27gabh-x8.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$6"}}]]
+7:[["children",{"s":"cau-chuyen","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ab2f4mhq12dz.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"vi","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Câu chuyện làng gốm Bát Tràng | vCraft"}],["$","meta","1",{"name":"description","content":"Sáu phân cảnh đưa bạn từ làng gốm bên sông Hồng qua bàn xoay, nét cọ và lò nung đến những người tiếp nối nghề gốm Bát Tràng."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.2dev_f8jhorz4.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","3",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$6"}},"a":"$@1b","u":"$@1c","b":"B1QqslaH_giCSmk1uyOWm"}
+13:null
+6:300
+1c:true
+6:C
+1b:0
+8:"$undefined"
+5:"$undefined"
+1a:"$undefined"
+14:"$undefined"

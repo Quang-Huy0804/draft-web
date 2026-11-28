@@ -1,0 +1,152 @@
+.discovery-section {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 1.7vw, 1.625rem);
+  padding-bottom: clamp(3rem, 7vw, 6rem);
+}
+
+.discovery-card {
+  --discovery-surface: #f0e5d8;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #183b511a;
+  border-radius: clamp(1.25rem, 2.2vw, 2rem);
+  background: var(--discovery-surface);
+}
+
+.discovery-card--artisans {
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+  grid-template-rows: 1fr;
+  min-height: clamp(21rem, 32vw, 28rem);
+}
+
+.discovery-card--map { --discovery-surface: #edf2f5; }
+.discovery-card--trace { --discovery-surface: #f1e9dd; }
+
+.discovery-media {
+  position: relative;
+  overflow: hidden;
+  height: clamp(11rem, 19vw, 18rem);
+  background: #ded1c0;
+}
+
+.discovery-card--artisans .discovery-media { height: auto; }
+.discovery-card--artisans .discovery-media > img { object-position: 50% 52%; }
+.discovery-media > img { object-fit: cover; }
+
+.discovery-map {
+  background: #f1ede5;
+}
+
+.discovery-map > img {
+  object-position: center 52%;
+}
+
+.discovery-media-note {
+  position: absolute;
+  right: .75rem;
+  bottom: .75rem;
+  padding: .3rem .55rem;
+  border-radius: .375rem;
+  background: #fffcf4ed;
+  color: var(--home-ink);
+  font: var(--type-caption);
+}
+
+a.discovery-media-note:hover { text-decoration: underline; }
+
+.trace-photo {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  translate: 0 -50%;
+}
+
+.trace-photo-base {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.trace-photo-qr {
+  position: absolute;
+  top: 57%;
+  left: 74%;
+  width: 25%;
+  height: auto;
+  translate: -50% -50%;
+  mix-blend-mode: multiply;
+}
+
+.discovery-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1.25rem, 3vw, 2.75rem);
+}
+
+.discovery-card--artisans .discovery-copy {
+  justify-content: center;
+  padding: clamp(1.5rem, 4.5vw, 4.5rem);
+}
+
+.discovery-copy > h2 {
+  margin: .5rem 0 .75rem;
+  text-wrap: balance;
+}
+
+.discovery-card--artisans h2 {
+  font: var(--type-h1);
+  max-width: 13ch;
+}
+
+.discovery-copy > p {
+  max-width: 41ch;
+  margin-bottom: 1.375rem;
+  font: var(--type-secondary);
+}
+
+.discovery-copy .home-button {
+  margin-top: auto;
+  min-height: 44px;
+  border-radius: 99rem;
+}
+
+.discovery-card--artisans .home-button { margin-top: 0; }
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .discovery-card {
+    transition: scale .25s ease-out;
+  }
+
+  .discovery-card:hover {
+    /* The scroll reveal sets an inline scale reset on these same cards. */
+    scale: 1.02 !important;
+  }
+}
+
+@media (max-width: 720px) {
+  .discovery-section {
+    grid-template-columns: 1fr;
+  }
+
+  .discovery-card--artisans {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    min-height: 0;
+  }
+
+  .discovery-media,
+  .discovery-card--artisans .discovery-media {
+    height: clamp(11rem, 53vw, 22rem);
+  }
+
+  .discovery-card--artisans .discovery-copy {
+    padding: clamp(1.25rem, 5vw, 2.25rem);
+  }
+}

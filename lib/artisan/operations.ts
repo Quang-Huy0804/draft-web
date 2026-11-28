@@ -1,0 +1,13 @@
+export const workshopId = 'gom-an-nhien';
+export type ProductionStep = { id: string; date: string; stage: string; description: string; images: string[] };
+export type WorkshopPublic = { id: string; name: string; representative: string; address: string; contact: string; history: string; story: string; photos: string[]; cover: string; certificates: { id: string; name: string; image: string }[] };
+export type WholesaleRequest = { sourceId?: string; id: string; workshopId: string; customer: string; contactId: string; item: string; quantity: number; deadline: string; description: string; image?: string; status: 'received' | 'offered' | 'accepted' | 'production' | 'delivered'; offer?: { unitPrice: number; finish: string; note: string; sentAt: string }; updates: { at: string; text: string }[] };
+export const defaultWorkshop: WorkshopPublic = { id: workshopId, name: 'Gốm An Nhiên', representative: 'Nguyễn Thu An', address: 'Bát Tràng, Hà Nội', contact: '', history: 'Gia đình gìn giữ nghề gốm qua nhiều thế hệ.', story: 'Từ khối đất bên sông Hồng đến những tác phẩm men lam, mỗi món gốm là một câu chuyện của bàn tay người thợ.', photos: ['/media/nghe-nhan-xuong-gom.jpg'], cover: '/media/nghe-nhan-xuong-gom.jpg', certificates: [] };
+export const defaultRequests: WholesaleRequest[] = [
+ { id: 'RFQ-001', workshopId, customer: 'Trà quán Mộc', contactId: 'moc', item: 'Cốc gốm in logo', quantity: 200, deadline: '2026-12-27', description: 'Cần giao trong một tháng. Men trắng ngà, in logo một màu; đóng hộp riêng từng cốc. Vui lòng báo giá theo chiếc, gồm chi phí in.', image: '/media/artisan/products/product-5.png', status: 'received', updates: [] },
+ { id: 'RFQ-002', workshopId, customer: 'Mai Anh', contactId: 'mai', item: 'Bộ ấm chén men rạn', quantity: 30, deadline: '2026-12-30', description: 'Quà tặng đối tác. Khách đã chọn xưởng trong dữ liệu mẫu.', status: 'accepted', offer: { unitPrice: 680000, finish: '2026-12-25', note: 'Đóng hộp quà theo yêu cầu.', sentAt: '2026-11-26T09:00:00Z' }, updates: [{at:'2026-11-27T09:00:00Z',text:'Khách đã chấp nhận báo giá (dữ liệu mẫu).'}] }
+];
+export const requestLabels = { received: 'Chờ chào giá', offered: 'Chờ khách chọn', accepted: 'Khách đã chọn xưởng', production: 'Đang sản xuất', delivered: 'Đã giao' };
+export function publicUrl(path: string) { return new URL(path, process.env.NEXT_PUBLIC_SITE_URL || window.location.origin).href; }
+
+export const sampleReviews=[{id:'review-1',product:'Bình sen men lam 25 cm',customer:'Mai Anh',rating:5,text:'Bình đóng gói chắc chắn, màu men rất đẹp.',reply:''},{id:'review-2',product:'Bộ ấm chén men rạn',customer:'Trà quán Mộc',rating:4,text:'Mong xưởng bổ sung hướng dẫn bảo quản.',reply:'Xưởng cảm ơn bạn, nên rửa nhẹ bằng khăn mềm.'}];

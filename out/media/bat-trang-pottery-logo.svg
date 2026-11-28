@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" className="bat-trang-logo">
+  <!-- Bottom glazed fill with wave top -->
+  <path d="M5.5 24.5 C7.5 22.5 11 22 14 24 C17 26 23 26 26 24 C29 22 32.5 22.5 34.5 24.5 C34.8 26.5 33.5 31 29.5 34.5 C25.5 38 14.5 38 10.5 34.5 C6.5 31 5.2 26.5 5.5 24.5 Z" fill="#F5E7D0" stroke="#F5E7D0" stroke-width="0.5" />
+
+  <!-- Wave divider line on glaze surface -->
+  <path d="M5.5 24.5 C8 22 12 22 15 24.5 C18 27 22 27 25 24.5 C28 22 32 22 34.5 24.5" fill="none" stroke="#1B3D54" stroke-width="1.2" stroke-linecap="round" />
+
+  <!-- Outer ceramic vase outline -->
+  <path d="M13 7.5 C13 6.8 14.5 6.2 20 6.2 C25.5 6.2 27 6.8 27 7.5 C27 8.2 25.5 8.8 20 8.8 C14.5 8.8 13 8.2 13 7.5 Z" stroke="#FFFFFF" stroke-width="1.5" fill="none" />
+  <path d="M14 8 C14 11 16 12 16 13 C16 15 6 18 5.2 25 C4.5 31 9 36.5 15 37.8 C18 38.4 22 38.4 25 37.8 C31 36.5 35.5 31 34.8 25 C34 18 24 15 24 13 C24 12 26 11 26 8" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" fill="none" />
+</svg>

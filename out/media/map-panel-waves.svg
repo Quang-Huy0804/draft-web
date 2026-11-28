@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 120" fill="none">
+  <defs>
+    <path id="paper-edge" d="M330 0C330 60 360 118 449 119" />
+    <clipPath id="paper">
+      <path d="M0 0H330C330 60 360 118 449 119L450 120H0Z" />
+    </clipPath>
+    <linearGradient id="porcelain" x1="0" y1="120" x2="370" y2="21" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d6e0df" />
+      <stop offset=".55" stop-color="#9bb8cf" />
+      <stop offset="1" stop-color="#597fa4" />
+    </linearGradient>
+    <linearGradient id="glaze" x1="0" y1="0" x2="450" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#48749b" stop-opacity=".08" />
+      <stop offset=".34" stop-color="#4476a4" />
+      <stop offset=".75" stop-color="#214f7d" />
+      <stop offset="1" stop-color="#123e67" />
+    </linearGradient>
+  </defs>
+
+  <path d="M330 0C330 60 360 118 449 119L450 120H328V0Z" fill="#f8f5ef" />
+  <g clip-path="url(#paper)">
+    <g stroke="url(#glaze)" stroke-width="1.7" stroke-linecap="round">
+      <path d="M15 120C68 122 83 96 118 98S172 109 207 91C234 77 239 70 263 67C291 63 293 24 324 17C353 10 369 30 388 45C405 58 431 57 450 51V120Z" fill="url(#porcelain)" />
+      <path d="M50 120C80 116 97 100 121 103S174 112 208 96C238 81 242 76 266 73C297 68 303 29 328 24C354 18 367 37 387 52C404 64 429 63 450 57" />
+      <path d="M68 120C89 114 109 106 130 109S177 118 212 103C240 91 250 82 273 78C304 71 310 36 334 30C355 26 371 44 390 59C407 71 428 68 450 63" />
+      <path d="M112 120C143 111 173 128 215 110C242 98 255 88 279 85C310 77 313 42 336 38C358 33 374 52 392 66C409 78 431 75 450 70" />
+      <path d="M150 120C170 124 190 122 222 113C248 105 263 95 284 92C313 87 322 48 342 46S374 59 394 72C411 83 430 82 450 77" />
+
+      <path d="M140 120C178 118 196 102 217 86C242 67 264 55 285 64C310 73 313 90 339 92C364 93 377 70 399 72C422 74 429 92 450 93V120Z" fill="#f3e9d8" />
+      <path d="M169 120C194 116 210 101 227 88C251 69 267 64 283 71C303 79 312 97 336 99C361 102 381 78 399 79C420 80 427 99 450 99" />
+      <path d="M192 120C211 117 222 105 238 92C257 76 268 72 282 79C301 87 311 103 337 106C363 109 382 85 400 86C419 87 429 105 450 105" />
+      <path d="M215 120C229 114 236 105 249 95C262 84 272 81 284 88C303 98 316 111 340 112C366 113 385 92 402 93C421 95 431 110 450 111" />
+
+      <path d="M226 120C250 108 268 102 286 105C305 109 319 117 337 113C356 109 365 95 384 96C403 97 409 113 430 114L450 113V120Z" fill="url(#porcelain)" />
+      <path d="M245 120C262 113 274 110 287 112C307 115 319 121 339 118C357 115 369 102 384 102C401 103 412 116 428 119" />
+      <path d="M271 120C291 116 301 122 318 123M351 120C366 118 373 108 385 109C395 109 405 117 415 120" />
+    </g>
+  </g>
+  <use href="#paper-edge" stroke="#e2c69e" stroke-width="1.4" />
+  <path d="M328 0C328 60 357 116 435 119" stroke="#fffdf9" stroke-width="1.6" />
+</svg>
